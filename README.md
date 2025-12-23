@@ -23,15 +23,7 @@ pip install SpeechRecognition
 ```
 
 ## ▶️ How to Run the Script
-1. Clone the Repository:
-   ```
-   git clone https://github.com/ShravanDalavi/Simple-Python-Mini-Projects.git
-   ```
-2. Navigate to Directory:
-   ```bash 
-          cd Simple-Python-Mini-Projects/Voice-Controlled\ Home\ Automation\ Simulator
-   ```
-3. Run the Script:
+
    ```bash 
     python home_automation.py
    ```
